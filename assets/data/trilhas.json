@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "nome": "Cidade de Salvador",
+    "tipo": "Colonização",
+    
+    "imagem": "assets/images/salvador.png",
+    "estrelas_necessarias": 0,
+    "x": 0.68,
+    "y": 0.58
+  },
+  {
+    "id": "2",
+    "nome": "Cidade de Recife",
+    "tipo": "Colonização",
+    "imagem": "assets/images/recife.png",
+    "estrelas_necessarias": 0,
+    "x": 0.92,
+    "y": 0.41
+  },
+  {
+    "id": "3",
+    "nome": "Cidade de Fortaleza",
+    "tipo": "Colonização", 
+    "imagem": "assets/images/fortaleza.png",
+    "estrelas_necessarias": 0,
+    "x": 0.68,
+    "y": 0.22
+  }
+]

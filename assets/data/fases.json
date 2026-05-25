@@ -1,0 +1,43 @@
+{
+  "id_trilha": "salvador_001",
+  "nome_trilha": "Fundação de Salvador",
+  "cidade": "Salvador",
+  "fases": [
+    {
+      "ordem": 1,
+      "tipo": "texto",
+      "titulo": "A Chegada de Thomé de Souza",
+      "conteudo": {
+        "texto": "Em 29 de março de 1549, Thomé de Souza aportou na Enseada do Porto da Barra. Ele trazia consigo a missão de fundar a primeira capital do Brasil, transformando uma vila fortificada em um centro administrativo para a coroa portuguesa.",
+        "imagem_url": "https://img.exemplo.com/fundacao_salvador.jpg",
+        "legenda": "Representação da chegada dos portugueses à Baía de Todos-os-Santos."
+      }
+    },
+    {
+      "ordem": 2,
+      "tipo": "quiz",
+      "titulo": "Desafio: A Primeira Capital",
+      "conteudo": {
+        "pergunta": "Por que Salvador foi escolhida para ser a sede do Governo Geral em 1549?",
+        "opcoes": [
+          "Devido à sua proximidade com a Argentina",
+          "Pela facilidade de defesa e posição estratégica da Baía de Todos-os-Santos",
+          "Porque já era a cidade mais populosa das Américas",
+          "Exclusivamente para a plantação de café"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "A posição elevada da 'Cidade Alta' facilitava a defesa contra invasores, enquanto a Baía de Todos-os-Santos oferecia um porto seguro e estratégico para o comércio com a Europa."
+      }
+    },
+    {
+      "ordem": 3,
+      "tipo": "texto",
+      "titulo": "A Cidade Fortaleza",
+      "conteudo": {
+        "texto": "A cidade foi planejada pelo mestre de obras Luís Dias. Salvador nasceu como uma 'cidade-fortaleza', dividida entre Cidade Baixa (porto e comércio) e Cidade Alta (administrativa e religiosa), um traçado que define a geografia local até os dias de hoje.",
+        "imagem_url": "https://img.exemplo.com/tracado_original.jpg",
+        "legenda": "Esboço do traçado histórico entre a Praça Municipal e o Terreiro de Jesus."
+      }
+    }
+  ]
+}
